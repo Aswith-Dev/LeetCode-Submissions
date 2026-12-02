@@ -174,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0543-diameter-of-binary-tree](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0543-diameter-of-binary-tree) |
+| [0623-add-one-row-to-tree](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0623-add-one-row-to-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -183,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0133-clone-graph](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0133-clone-graph) |
 | [0543-diameter-of-binary-tree](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0547-number-of-provinces) |
+| [0623-add-one-row-to-tree](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0623-add-one-row-to-tree) |
 | [0684-redundant-connection](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0684-redundant-connection) |
 ## Breadth-First Search
 |  |
@@ -191,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0133-clone-graph](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0133-clone-graph) |
 | [0547-number-of-provinces](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0547-number-of-provinces) |
+| [0623-add-one-row-to-tree](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0623-add-one-row-to-tree) |
 | [0684-redundant-connection](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0684-redundant-connection) |
 ## Binary Tree
 |  |
@@ -200,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0543-diameter-of-binary-tree](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0543-diameter-of-binary-tree) |
+| [0623-add-one-row-to-tree](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0623-add-one-row-to-tree) |
 ## Stack
 |  |
 | ------- |
