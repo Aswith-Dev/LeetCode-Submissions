@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0643-maximum-average-subarray-i) |
 | [0713-subarray-product-less-than-k](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0713-subarray-product-less-than-k) |
 | [0735-asteroid-collision](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0735-asteroid-collision) |
+| [0739-daily-temperatures](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0739-daily-temperatures) |
 | [0904-fruit-into-baskets](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0904-fruit-into-baskets) |
 | [0977-squares-of-a-sorted-array](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0977-squares-of-a-sorted-array) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0992-subarrays-with-k-different-integers) |
@@ -211,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0735-asteroid-collision](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0735-asteroid-collision) |
+| [0739-daily-temperatures](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0739-daily-temperatures) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Queue
 |  |
@@ -242,4 +244,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0032-longest-valid-parentheses) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
