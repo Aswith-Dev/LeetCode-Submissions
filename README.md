@@ -213,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0735-asteroid-collision](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0901-online-stock-span) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Queue
 |  |
@@ -248,4 +249,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0739-daily-temperatures](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0901-online-stock-span) |
+## Design
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0901-online-stock-span) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/Aswith-Dev/LeetCode-Submissions/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
